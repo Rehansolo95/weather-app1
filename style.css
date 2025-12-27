@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #0e1726 0% #0b1220 100%);
+    color: #eee3e3;
+    text-align: center;
+}
+main {
+    margin: 8vh auto;
+    width: 90%;
+    max-width: 480px;
+    background: #151f32;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px30px rgba(0,0,0,0.35)
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 1.6em;
+}
+
+.search-box {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin: 14 px 0 18px;
+    text-align: left;
+}
+
+.search-box label {
+    font-size: 0.9rem;
+    color: gba(230, 230, 230, 0.9);
+}
+
+input, button {
+   width: 100%;
+   padding: 10px 12px;
+   border-radius: 10px;
+   border: 1px solid rgba(255,255, 255, 0.10);
+   background: #0f172a;
+   color: #e6e6e6;
+   outline: none;
+}
+
+button {
+    background: #4a2ec9;
+    color: white;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 1.2em;
+}
